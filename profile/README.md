@@ -71,13 +71,10 @@
 <div align="center">
 <sub>One account, one panel — on desktop, tablet and phone.</sub>
 <br><br>
-<img src="assets/desktop-1.webp" alt="Winvestour on desktop" width="560">&nbsp;
-<img src="assets/tablet-1.webp" alt="Winvestour on tablet" width="230">
-<br><br>
-<img src="assets/phone-1.webp" alt="" width="180">&nbsp;
-<img src="assets/phone-2.webp" alt="" width="180">&nbsp;
-<img src="assets/phone-3.webp" alt="" width="180">&nbsp;
-<img src="assets/phone-4.webp" alt="" width="180">
+<img src="assets/phone-1.webp" alt="Winvestour screenshot 1" width="190">&nbsp;
+<img src="assets/phone-2.webp" alt="Winvestour screenshot 2" width="190">&nbsp;
+<img src="assets/phone-3.webp" alt="Winvestour screenshot 3" width="190">&nbsp;
+<img src="assets/phone-4.webp" alt="Winvestour screenshot 4" width="190">
 <br><br>
 <a href="https://www.winvestour.com/winvestour/screenshots">See all screenshots →</a>
 </div>
