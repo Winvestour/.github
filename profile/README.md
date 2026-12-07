@@ -110,7 +110,7 @@ Yes. Domain registration and hosting are purchased from the same dashboard, and 
 
 [Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
 
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
+[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [TikTok](https://www.tiktok.com/@winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
 
 <sub>© Winvestour LLC · United States</sub>
 
