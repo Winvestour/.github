@@ -16,8 +16,7 @@ AI is our toolbox; the craft is ours.
 
 <br>
 
-<a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/winvestour.com-0072CE?style=for-the-badge" alt="winvestour.com" height="40"></a>&nbsp;
-<a href="https://play.google.com/store/apps/dev?id=8823131376002507137"><img src="https://img.shields.io/badge/Google_Play-Winvestour-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play — Winvestour" height="40"></a>
+<a href="https://www.winvestour.com"><b>winvestour.com</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/dev?id=8823131376002507137"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@Winvestour"><b>YouTube</b></a>
 
 </div>
 
@@ -36,7 +35,7 @@ Four apps, each focused on one job. One Winvestour account works across all of t
     </td>
     <td width="50%" valign="top">
       <img src="assets/icon-wocial.png" width="48" align="left" alt=""><b>&nbsp;Wocial</b><br>
-      Plan, create and publish social media content with AI, on autopilot or with your approval on every post.<br>
+      Social media, planned and posted. AI drafts on-brand posts for every platform; approve each one, or let autopilot run.<br>
       <a href="https://www.winvestour.com/wocial">Website</a> · <a href="https://play.google.com/store/apps/details?id=com.winvestour.social">Google Play</a> · <a href="https://github.com/Winvestour/wocial">Repository</a>
     </td>
   </tr>
@@ -58,12 +57,11 @@ Four apps, each focused on one job. One Winvestour account works across all of t
 
 ## Built on one platform
 
-| | | |
-|---|---|---|
-| ✨ **AI built in**<br>Text, images and content planning inside the apps. | 🌐 **Up to 33 languages**<br>Stores open in the visitor's language, right-to-left included. | 🔗 **Your own domain**<br>Connect a domain or buy one; hosting and SSL included. |
-| 💳 **Secure payments**<br>Card details never reach our servers; payments are processed by Stripe. | 🔑 **One account**<br>Sign in once and use any of the four apps. | 🛡️ **Your data stays yours**<br>Export your data or delete your account whenever you want. |
-
-<br>
+- **One account** for all four apps, on Android, Windows, Linux and in any browser.
+- **Payments through Stripe.** Card details never reach our servers.
+- **Up to 33 languages** for storefronts, right-to-left scripts included.
+- **Your own domain**, with hosting and SSL included, or a free name.winvestour.com address.
+- **Your data stays yours.** Export it or delete your account whenever you want.
 
 ## Download
 
@@ -109,10 +107,6 @@ Yes. Domain registration and hosting are purchased from the same dashboard, and 
 <div align="center">
 
 ## Keep buzzing.
-
-<a href="https://www.winvestour.com"><img src="https://img.shields.io/badge/Visit_winvestour.com-0072CE?style=for-the-badge" alt="Visit winvestour.com" height="40"></a>
-
-<br><br>
 
 [Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
 
