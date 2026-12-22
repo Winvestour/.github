@@ -57,7 +57,7 @@ Four apps, each focused on one job. One Winvestour account works across all of t
 
 ## Built on one platform
 
-- **One account** for all four apps, on Android, Windows, Linux and in any browser.
+- **One account** for all four apps, on Android, Linux and in any browser.
 - **Payments through Stripe.** Card details never reach our servers.
 - **Up to 33 languages** for storefronts, right-to-left scripts included.
 - **Your own domain**, with hosting and SSL included, or a free name.winvestour.com address.
@@ -65,16 +65,16 @@ Four apps, each focused on one job. One Winvestour account works across all of t
 
 ## Download
 
-The apps run on Android, Windows, Linux and in the browser. Android builds are on Google Play (or as a direct APK); Windows and Linux installers are built in the open from the repositories below and published on each repository's Releases page.
+The apps run on Android, Linux and in the browser. Android builds are on Google Play (or as a direct APK); Linux installers are built in the open from the repositories below and published on each repository's Releases page.
 
-| App | Android | Windows | Linux | Source |
-|---|---|---|---|---|
-| **Wommerce** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.commerce) · [APK](https://www.winvestour.com/downloads/Wommerce.apk) | [.exe](https://www.winvestour.com/downloads/Wommerce-Setup-x64.exe) | [.deb](https://www.winvestour.com/downloads/Wommerce.deb) | [Releases](https://github.com/Winvestour/wommerce/releases) |
-| **Wocial** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.social) · [APK](https://www.winvestour.com/downloads/Wocial.apk) | [.exe](https://www.winvestour.com/downloads/Wocial-Setup-x64.exe) | [.deb](https://www.winvestour.com/downloads/Wocial.deb) | [Releases](https://github.com/Winvestour/wocial/releases) |
-| **Winfluencers** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.influencer) · [APK](https://www.winvestour.com/downloads/Winfluencers.apk) | [.exe](https://www.winvestour.com/downloads/Winfluencers-Setup-x64.exe) | [.deb](https://www.winvestour.com/downloads/Winfluencers.deb) | [Releases](https://github.com/Winvestour/winfluencers/releases) |
-| **Wellers** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.reseller) · [APK](https://www.winvestour.com/downloads/Wellers.apk) | [.exe](https://www.winvestour.com/downloads/Wellers-Setup-x64.exe) | [.deb](https://www.winvestour.com/downloads/Wellers.deb) | [Releases](https://github.com/Winvestour/wellers/releases) |
+| App | Android | Linux | Source |
+|---|---|---|---|
+| **Wommerce** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.commerce) · [APK](https://www.winvestour.com/downloads/Wommerce.apk) | [.deb](https://www.winvestour.com/downloads/Wommerce.deb) | [Releases](https://github.com/Winvestour/wommerce/releases) |
+| **Wocial** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.social) · [APK](https://www.winvestour.com/downloads/Wocial.apk) | [.deb](https://www.winvestour.com/downloads/Wocial.deb) | [Releases](https://github.com/Winvestour/wocial/releases) |
+| **Winfluencers** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.influencer) · [APK](https://www.winvestour.com/downloads/Winfluencers.apk) | [.deb](https://www.winvestour.com/downloads/Winfluencers.deb) | [Releases](https://github.com/Winvestour/winfluencers/releases) |
+| **Wellers** | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.reseller) · [APK](https://www.winvestour.com/downloads/Wellers.apk) | [.deb](https://www.winvestour.com/downloads/Wellers.deb) | [Releases](https://github.com/Winvestour/wellers/releases) |
 
-Releases also carry `.msi`, `.rpm` and `.AppImage` packages. Every app also works in the browser at [www.winvestour.com](https://www.winvestour.com), with the same account and the same data.
+Releases also carry `.rpm` and `.AppImage` packages. Every app also works in the browser at [www.winvestour.com](https://www.winvestour.com), with the same account and the same data.
 
 ## What's in these repositories
 
@@ -87,15 +87,11 @@ No. One Winvestour account works across Wommerce, Wocial, Winfluencers and Welle
 </details>
 
 <details><summary><b>Which devices do the apps run on?</b></summary><br>
-Android phones and tablets, Windows 10/11 and Linux computers, and any modern web browser. Sign in with the same account everywhere and your data stays in sync.
+Android phones and tablets, Linux computers, and any modern web browser. Sign in with the same account everywhere and your data stays in sync.
 </details>
 
 <details><summary><b>What does it cost?</b></summary><br>
 Creating an account is free. Winfluencers and Wellers are free to join. Wommerce and Wocial are paid plans that start with a free trial; every price is published on each app's page at winvestour.com.
-</details>
-
-<details><summary><b>Why does Windows warn about an unknown publisher?</b></summary><br>
-The Windows installers are not code-signed yet, so Windows SmartScreen may show an "unknown publisher" prompt. The installers are built from the public source in these repositories, so you can check exactly what you are installing.
 </details>
 
 <details><summary><b>Can I buy hosting and a domain too?</b></summary><br>
