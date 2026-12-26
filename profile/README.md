@@ -63,6 +63,14 @@ https://github.com/user-attachments/assets/8447135c-6478-45a6-8bb0-47bde0bca78a
 
 <br>
 
+### Wocial Studio: Run your social media by talking
+
+Campaigns, posts, visuals and Reels, all in one conversation. Just say it. Or type it.
+
+https://github.com/user-attachments/assets/fceee2e4-20ce-4e56-8dbe-670cf9602669
+
+<br>
+
 ## Built on one platform
 
 - **One account** for all four apps, on Android and in any browser.
